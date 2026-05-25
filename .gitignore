@@ -1,0 +1,57 @@
+# Java / Spring Boot
+target/
+*.jar
+*.war
+*.ear
+*.nar
+/bin/
+/.classpath
+/.factorypath
+/.project
+/.settings
+/.springBeans
+/.sts4-cache
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+*.log
+*.rar
+*.zip
+*.gz
+*.bak
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+
+# Node / React
+node_modules/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+dist/
+
+# Build output
+build/
+out/
+.gradle/
+
+# File storage
+file-storage/
+*.xlsx
+*.pdf
+
+# Database
+*.sql.bak
+*.sql.backup
